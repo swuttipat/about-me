@@ -1,0 +1,1373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wuttipat Sricharoensuk, Data and Commercial</title>
+<meta name="description" content="Personal profile and project record for Wuttipat Sricharoensuk, commercial analytics and business intelligence.">
+</head>
+<body>
+
+<script>
+/* ==========================================================================
+   EDIT HERE. Everything on this page is generated from the objects below.
+
+   To add a project        : add one object to BUILDS.
+   To add a credential     : add one object to CERTS.
+   To add a role           : add one object to ROLES (newest first).
+   To change a number      : edit METRICS.
+   To retune the skill bars: edit SKILLS. These are self assessed, so they
+                             are the one set of values worth reviewing before
+                             sending this page to anyone.
+
+   Nothing below the "RENDER" banner needs to change when you add content.
+   After editing, bump the version in the filename for a substantive rewrite,
+   or save in place for a small tweak.
+   ========================================================================== */
+
+const PAGE = {
+  updated: '1 August 2026',
+  version: 'v1'
+};
+
+const PROFILE = {
+  name: 'Wuttipat Sricharoensuk',
+  nickname: 'Max',
+  headline: 'Commercial analytics, built on ten years of solving operational problems',
+  positioning: 'Data and Commercial',
+  currentRole: 'Trade Strategy Supervisor',
+  currentOrg: 'CJ MORE',
+  location: 'Bangkok, Thailand',
+  email: 'sr.wuttipat@gmail.com',
+  /* Empty string hides the phone chip. Left blank because this file is
+     published on a public GitHub Pages URL. Fill it back in for a private
+     copy sent directly to a recruiter. */
+  phone: '',
+  linkedin: 'linkedin.com/in/wuttipat-sricharoensuk',
+  linkedinUrl: 'https://linkedin.com/in/wuttipat-sricharoensuk',
+  github: 'github.com/swuttipat',
+  githubUrl: 'https://github.com/swuttipat',
+  kaggle: 'kaggle.com/wuttipats',
+  kaggleUrl: 'https://www.kaggle.com/wuttipats',
+  // Present, then past, then future.
+  summary: [
+    'Today I own trade strategy at CJ MORE. That means the annual commercial target setting framework, the trade promotion calendar, and the analysis that decides which promotions run and which get cut. I build the reporting myself in Power BI on BigQuery rather than waiting on a queue, which is what lets a promotion question get answered inside the same meeting.',
+    'Before this I spent sixteen months at Lazada Thailand as a Key Account Manager, running roughly 100 FMCG sellers and about 50M THB of monthly portfolio GMV. Before that came eight years in engineering: electrical, purchasing, then aircraft maintenance at Thai AirAsia. I taught myself SQL, Python and Power BI on evenings and weekends through Google certificates and DataCamp tracks, then moved across on the strength of the work rather than a second degree.',
+    'What I am looking for next is a commercial analytics, business intelligence or insights role where the analysis is expected to change a decision, not just describe one. The combination I offer is narrow but useful: enough technical depth to build the pipeline and the model, and enough commercial time in seat to know which number the buyer or the seller actually acts on.'
+  ]
+};
+
+const METRICS = [
+  { value: 10,  suffix: '+',  label: 'Years professional experience',   note: 'Engineering, then commercial' },
+  { value: 3,   suffix: '+',  label: 'Years in retail and e-commerce',  note: 'Analytics, trade, accounts' },
+  { value: 100, prefix: '~',  label: 'FMCG sellers managed',            note: 'Lazada Thailand, mass segment' },
+  { value: 50,  prefix: '~', suffix: 'M', label: 'THB monthly GMV',     note: 'Portfolio under management' },
+  { value: 8,   suffix: 'x',  label: 'Faster reporting',                note: '4 hours down to 30 minutes' }
+];
+
+/* Career phases. Widths on the phase bar are proportional to the year span. */
+const PHASES = [
+  { label: 'Engineering',        from: 2014, to: 2023, note: 'Electrical, purchasing, aircraft maintenance' },
+  { label: 'E-commerce',         from: 2023, to: 2025, note: 'Key account management at Lazada' },
+  { label: 'Retail strategy',    from: 2025, to: 2026, note: 'Trade strategy and analytics at CJ MORE' }
+];
+
+const PIVOT = { year: 2022, label: 'Self taught pivot begins' };
+
+/* Newest first. */
+const ROLES = [
+  {
+    role: 'Trade Strategy Supervisor', org: 'CJ MORE', period: 'May 2025 to present', current: true,
+    points: [
+      'Own the annual commercial target setting framework, translating business strategy into measurable sales targets and performance criteria.',
+      'Run data driven trade strategy across customer behaviour, competitor benchmarking, promotions and market trends.',
+      'Maintain the Trade Promotion Calendar with cross functional teams and track KPIs to evaluate and retune future plans.',
+      'Apply generative AI to automate routine analysis, which moves the time saved into decision work.'
+    ]
+  },
+  {
+    role: 'Key Account Manager', org: 'Lazada Thailand', period: 'December 2023 to April 2025',
+    points: [
+      'Grew key FMCG mass segment accounts through account strategy and cross functional collaboration.',
+      'Executed launches and promotions, negotiated terms with decision makers, and adapted plans off sales and trend analysis.'
+    ]
+  },
+  {
+    role: 'Aircraft Mechanic', org: 'Thai AirAsia', period: 'May 2018 to November 2023',
+    points: [
+      'Scheduled preventive and unscheduled maintenance on the fleet, working to strict organisational maintenance requirements.'
+    ]
+  },
+  {
+    role: 'Purchase Engineer', org: 'First Technology', period: 'August 2017 to March 2018',
+    points: [
+      'Used data driven supplier analysis to negotiate cost reductions and better supplier terms.'
+    ]
+  },
+  {
+    role: 'Electrical Engineer', org: 'Thai Toko Engineering', period: 'May 2014 to September 2016',
+    points: [
+      'Built project budgets estimating labour, material and construction cost, and held fiscal discipline through execution.'
+    ]
+  }
+];
+
+const EDUCATION = {
+  school: 'King Mongkut University of Technology North Bangkok',
+  degree: 'Bachelor of Engineering, Electrical Engineering',
+  period: 'May 2010 to March 2014',
+  detail: 'GPAX 3.19'
+};
+
+/* Professional work. viz.type is 'compare' or 'uplift'. */
+const WORK = [
+  {
+    title: 'Business Performance Insight Dashboard',
+    org: 'CJ MORE',
+    period: '2025 to present',
+    stack: ['Power BI', 'BigQuery', 'SQL'],
+    problem: 'Performance monitoring, cannibalization detection and sales insight all ran off manual pulls, so a single question cost most of a morning before anyone could act on it.',
+    approach: 'Built an automated Power BI dashboard on BigQuery. The SQL layer owns the joins and the grain, the report owns the questions, and neither has to be rebuilt when the other changes.',
+    result: 'Data preparation dropped from 4 hours to 30 minutes per task, and promotion decisions moved inside the meeting that raised them.',
+    viz: {
+      type: 'compare',
+      caption: 'Data preparation time per task',
+      unit: 'minutes',
+      items: [
+        { label: 'Before', value: 240, tone: 'muted' },
+        { label: 'After',  value: 30,  tone: 'accent' }
+      ]
+    }
+  },
+  {
+    title: 'Campaign Voucher and Out of Stock Tracker',
+    org: 'Lazada Thailand',
+    period: '2023 to 2025',
+    stack: ['Excel', 'Power Query', 'Power Pivot'],
+    problem: 'Campaign progress was tracked by hand. Voucher gaps and out of stock lines surfaced too late in the campaign window to be worth fixing.',
+    approach: 'Automated the tracker with Power Query and Power Pivot so seller voucher status and stock refill needs refresh on open, and the gap list is ready before the seller call rather than after it.',
+    result: 'Seller voucher adoption and out of stock refill rates both improved by 35%.',
+    viz: {
+      type: 'uplift',
+      caption: 'Result versus pre automation baseline',
+      unit: 'index, baseline = 100',
+      baseline: 100,
+      items: [
+        { label: 'Seller voucher adoption', value: 135 },
+        { label: 'Out of stock refill rate', value: 135 }
+      ]
+    }
+  }
+];
+
+/* Personal builds. status: 'Live' | 'In use' | 'Prototype' | 'Planning' | 'Ongoing'
+   links: [] takes as many as you like, e.g. a demo and a source repo. */
+const BUILDS = [
+  {
+    name: 'Calorie Snap',
+    tag: 'Mobile app',
+    status: 'Live',
+    blurb: 'Photograph a meal, get the calorie and macro estimate back. Built as an installable PWA so it behaves like a native app on iOS.',
+    detail: 'Scans route through a Vercel serverless function to Claude vision. Two personalisation signals feed the model as hints and never as overrides: past thumbs up and down corrections, and a habit prior built from foods the user logs often. Auth and diary history sit in Supabase because iOS Safari evicts local storage from standalone PWAs and was quietly wiping history.',
+    stack: ['React', 'Vite', 'Claude API', 'Supabase', 'Vercel'],
+    links: [
+      { label: 'Open the app', url: 'https://calorie-snap-sooty.vercel.app' },
+      { label: 'Source', url: 'https://github.com/swuttipat/calorie-snap' }
+    ]
+  },
+  {
+    name: 'Personal spend pipeline and dashboard',
+    tag: 'Data pipeline',
+    status: 'In use',
+    blurb: 'Seventy three months of my own transactions, fetched from Gmail, cleaned in Python, and explored in a browser dashboard with cross filtering.',
+    detail: 'The dashboard receives the fact table rather than pre aggregated totals: all 12,423 transactions ship as a 241 KB dictionary encoded columnar payload and the browser does its own bucketing. That is what makes "food, one account, by week" possible, which a monthly total can never answer. Its in browser aggregation was checked against the Python output across 73 months and 759 category cells with zero mismatches.',
+    stack: ['Python', 'Pandas', 'IMAP', 'Vanilla JS'],
+    links: []
+  },
+  {
+    name: 'Flight price tracker',
+    tag: 'Decision tool',
+    status: 'In use',
+    blurb: 'Tracks 13 routes out of Bangkok and answers two separate questions: when to book, and when to fly.',
+    detail: 'Two datasets per collection run. The booking view scores today\'s fare as a percentile against its own history so a "deal" is defined against the route rather than a gut feel. The flying view finds the cheapest departure date across a 180 day horizon. Routes with no booking history are backfilled from the cheapest calendar fare rather than shown as empty.',
+    stack: ['Python', 'Travelpayouts API', 'Vanilla JS'],
+    links: []
+  },
+  {
+    name: 'Pomodoro PWA',
+    tag: 'Mobile app',
+    status: 'Live',
+    blurb: 'Focus timer with on device history: totals, streaks, a session log and a chart. Installable, and works with no connection.',
+    detail: 'Single file vanilla build, deployed on GitHub Pages. The service worker is network first and reloads itself when a new version ships, so an installed copy never goes stale.',
+    stack: ['HTML', 'CSS', 'Vanilla JS', 'GitHub Pages'],
+    links: [
+      { label: 'Open the app', url: 'https://swuttipat.github.io/pomodoro/' },
+      { label: 'Source', url: 'https://github.com/swuttipat/pomodoro' }
+    ]
+  },
+  {
+    name: 'Water Tracker',
+    tag: 'Mobile app',
+    status: 'Live',
+    blurb: 'Daily water intake logging as an installable PWA. Small on purpose: one job, one screen, no account.',
+    detail: '',
+    stack: ['React', 'Vite'],
+    links: [
+      { label: 'Open the app', url: 'https://drink-water-tracker-xi.vercel.app' },
+      { label: 'Source', url: 'https://github.com/swuttipat/drink_water-tracker' }
+    ]
+  },
+  {
+    name: 'Browser game set',
+    tag: 'Experiments',
+    status: 'Live',
+    blurb: 'Five single file browser games, including a negotiation league and a bidding game built around commercial intuition rather than reflexes.',
+    detail: 'Deliberately constrained to one HTML file each. The constraint keeps them shippable in an evening and makes the game logic the only thing that matters.',
+    stack: ['HTML', 'CSS', 'Vanilla JS'],
+    links: [
+      { label: 'High Noon', url: 'https://github.com/swuttipat/high-noon' },
+      { label: 'Bidding God', url: 'https://github.com/swuttipat/bidding-god' }
+    ]
+  },
+  {
+    name: 'Probiotic brand launch',
+    tag: 'Commercial',
+    status: 'Planning',
+    blurb: 'Side business groundwork: Lazada seller setup, fee and margin modelling, policy review and a phased launch plan.',
+    detail: 'The commercial half of the same skill set, applied to my own money rather than an employer\'s. Fee calculator, category sales research and a task tracker running from May to November 2026.',
+    stack: ['Excel', 'Market research', 'Lazada Seller Center'],
+    links: []
+  }
+];
+
+/* GitHub data science portfolio, grouped. Add a project by adding one object
+   to the right group's items array; add a group by adding one object here. */
+const GITHUB = {
+  profile: 'https://github.com/swuttipat',
+  kaggle:  'https://www.kaggle.com/wuttipats',
+  groups: [
+    {
+      group: 'Machine learning and modelling',
+      note: 'Supervised and unsupervised models on business shaped problems.',
+      items: [
+        {
+          name: 'Customer segmentation with clustering',
+          technique: 'Clustering, customer personality analysis',
+          status: 'Complete',
+          blurb: 'Segments 2,240 customers across 29 variables into personality groups a marketing team can actually target.',
+          detail: 'Most of the work sits upstream of the model. Identifier columns dropped because they leak nothing and only add noise, every column dtype validated, income nulls removed, then outliers cut: birth years before 1900, which are either data entry errors or deceased customers, and the extreme income tail. An income segment feature was engineered off the quartiles before any clustering ran.',
+          stack: ['Python', 'pandas', 'scikit-learn', 'seaborn'],
+          links: [
+            { label: 'Repo', url: 'https://github.com/swuttipat/customer-segmentation-with-clustering-model' },
+            { label: 'Kaggle', url: 'https://www.kaggle.com/code/wuttipats/customer-segmentation-with-clustering-model' }
+          ]
+        },
+        {
+          name: 'German credit risk model',
+          technique: 'Classification, risk scoring',
+          status: 'Complete',
+          blurb: 'Trains and evaluates a credit risk classifier on the German credit dataset, the standard benchmark for lending decisions.',
+          detail: 'A lending model is a good test of whether you understand your own error costs, because approving a bad borrower and rejecting a good one are not the same mistake and accuracy treats them as if they were. Published as a Kaggle notebook.',
+          stack: ['Python', 'scikit-learn', 'pandas'],
+          links: [
+            { label: 'Repo', url: 'https://github.com/swuttipat/german-credit-risk' },
+            { label: 'Kaggle', url: 'https://www.kaggle.com/code/wuttipats/german-credit-risk-model-training-and-evaluating' }
+          ]
+        },
+        {
+          name: 'Fraud detection with SMOTE',
+          technique: 'Imbalanced classification',
+          status: 'Complete',
+          blurb: 'Fraud is rare by definition, which is what makes accuracy a useless measure of a fraud model.',
+          detail: 'Applies SMOTE to synthesise minority class examples, then compares what resampling does to the model\'s ability to catch real fraud rather than to its headline score. A classifier that predicts "not fraud" every time can still be 99% accurate, so this is the failure mode the notebook is built around.',
+          stack: ['Python', 'imbalanced-learn', 'scikit-learn'],
+          links: [
+            { label: 'Repo', url: 'https://github.com/swuttipat/fraud-detection' },
+            { label: 'Kaggle', url: 'https://www.kaggle.com/code/wuttipats/applying-smote-to-fraud-detection' }
+          ]
+        },
+        {
+          name: 'Climate forecasting with SARIMA',
+          technique: 'Time series forecasting',
+          status: 'Complete',
+          blurb: 'Forecasts mean daily temperature for Delhi with a seasonal ARIMA model, on a pre split train and test set.',
+          detail: 'Seasonal order is selected by pmdarima auto_arima rather than read off a plot by eye, which makes the choice reproducible and testable. The same shape of problem as forecasting weekly category sales, which is why it was worth building.',
+          stack: ['Python', 'pmdarima', 'statsmodels'],
+          links: [
+            { label: 'Repo', url: 'https://github.com/swuttipat/climate-time-series-analysis' },
+            { label: 'Kaggle', url: 'https://www.kaggle.com/code/wuttipats/climate-sarima-forecasting' }
+          ]
+        }
+      ]
+    },
+    {
+      group: 'Deep learning',
+      note: 'Text and image models, including the ones that taught me to distrust a good score.',
+      items: [
+        {
+          name: 'COVID tweet sentiment classification',
+          technique: 'NLP, text classification',
+          status: 'Ongoing',
+          blurb: 'Classifies sentiment in pandemic era tweets, from raw text through to a labelled prediction.',
+          detail: 'Runs the full text pipeline: cleaning, word cloud exploration to see what the corpus actually contains, preprocessing, then feature assignment and classification. Still marked ongoing in the notebook rather than dressed up as finished.',
+          stack: ['Python', 'NLTK', 'scikit-learn'],
+          links: [
+            { label: 'Repo', url: 'https://github.com/swuttipat/covid19-tweet-text-sentiment-classification' },
+            { label: 'Kaggle', url: 'https://www.kaggle.com/code/wuttipats/covid19-tweet-text-sentiment-classification' }
+          ]
+        },
+        {
+          name: 'Water bottle fill level classifier',
+          technique: 'Computer vision, transfer learning',
+          status: 'Complete',
+          blurb: 'Classifies bottle images as full, half or overflowing, comparing a custom CNN against a pre-trained ResNet50.',
+          detail: 'The version history is the point. An early run scored above 80% and I traced it to class imbalance rather than real skill, because most of the training set was already labelled full. Later versions add resampling, a confusion matrix, error analysis, and the ResNet50 comparison as a benchmark. Catching your own inflated metric is worth more than the metric.',
+          stack: ['Python', 'TensorFlow', 'Keras', 'ResNet50'],
+          links: [
+            { label: 'Repo', url: 'https://github.com/swuttipat/water_bottle_image-classification' },
+            { label: 'Kaggle', url: 'https://www.kaggle.com/code/wuttipats/water-bottle-images-classification-cnn-resnet50' }
+          ]
+        },
+        {
+          name: 'Dog breed classifier, on a dataset I built',
+          technique: 'Computer vision, dataset creation',
+          status: 'Baseline',
+          blurb: 'Six breeds classified from photographs. The dataset is mine: pulled from the Dog CEO API, structured by breed, and published on Kaggle before any model was trained on it.',
+          detail: 'Most image classification projects start by downloading someone else\'s data. This one starts a step earlier. Images are pulled from the Dog CEO API, stored one folder per breed with the breed encoded in each filename, then published as a public Kaggle dataset so the notebook is reproducible by anyone who opens it. The model is a deliberate baseline, the reference number later versions have to beat rather than a finished result.',
+          stack: ['Python', 'TensorFlow', 'Keras', 'Dog CEO API'],
+          links: [
+            { label: 'Notebook', url: 'https://www.kaggle.com/code/wuttipats/dog-breed-images-classification-model-baseline' },
+            { label: 'Dataset', url: 'https://www.kaggle.com/datasets/wuttipats/dog-breed-image-classification-dataset' }
+          ]
+        }
+      ]
+    },
+    {
+      group: 'Data engineering and deployment',
+      note: 'Getting data in, and getting a model out to something that can be called.',
+      items: [
+        {
+          name: 'Lazada health products, scrape to insight',
+          technique: 'Web scraping, e-commerce EDA',
+          status: 'Complete',
+          blurb: 'End to end on data I collected myself: a Selenium scraper pulls Lazada health and wellness listings, then the analysis reads price, rating and category structure off them.',
+          detail: 'Three stages in sequence: the scraper collects raw listings, a cleaning notebook resolves that dump into an analysis table, and a separate EDA notebook works the cleaned file. Splitting collection from cleaning from analysis is what lets any one of them be re-run without touching the others. The cleaned result is published as a public Kaggle dataset, so the analysis is reproducible rather than sitting on my own disk.',
+          stack: ['Python', 'Selenium', 'pandas', 'seaborn'],
+          links: [
+            { label: 'Scraper', url: 'https://github.com/swuttipat/webscraping-lazada-health-products' },
+            { label: 'Analysis', url: 'https://github.com/swuttipat/e-commerce-health-products-analysis' },
+            { label: 'Dataset', url: 'https://www.kaggle.com/datasets/wuttipats/lazada-thailand-health-products-dataset' }
+          ]
+        },
+        {
+          name: 'Model served through FastAPI, Docker and Heroku',
+          technique: 'ML deployment',
+          status: 'Complete',
+          blurb: 'Takes a trained classifier out of a notebook and puts it behind an HTTP endpoint anything can call.',
+          detail: 'FastAPI application, Uvicorn server, packaged as a Docker image, deployed to Heroku. The model is deliberately small. The point of the project is the path from notebook to running service, which is the step most analysis work never takes.',
+          stack: ['FastAPI', 'Docker', 'Heroku', 'Uvicorn'],
+          links: [{ label: 'Repo', url: 'https://github.com/swuttipat/iris-ml-fastapi-docker-heroku' }]
+        }
+      ]
+    }
+  ]
+};
+
+/* Self assessed. 0 to 100. Review these before sending the page anywhere. */
+const SKILLS = [
+  {
+    group: 'Analytics and BI',
+    items: [
+      { name: 'Power BI and DAX', level: 90 },
+      { name: 'SQL', level: 88 },
+      { name: 'Excel, Power Query, Power Pivot', level: 88 },
+      { name: 'BigQuery', level: 75 },
+      { name: 'Looker Studio', level: 65 },
+      { name: 'Tableau', level: 55 }
+    ]
+  },
+  {
+    group: 'Programming and data',
+    items: [
+      { name: 'Python, pandas', level: 80 },
+      { name: 'Data modelling', level: 82 },
+      { name: 'Statistics and experimentation', level: 70 },
+      { name: 'Git', level: 60 }
+    ]
+  },
+  {
+    group: 'Commercial',
+    items: [
+      { name: 'Trade promotion planning', level: 90 },
+      { name: 'Key account management', level: 85 },
+      { name: 'Category and portfolio analysis', level: 85 },
+      { name: 'Competitor benchmarking', level: 80 }
+    ]
+  },
+  {
+    group: 'AI assisted work',
+    items: [
+      { name: 'Prompt engineering', level: 85 },
+      { name: 'AI assisted analysis', level: 85 },
+      { name: 'Workflow automation', level: 78 }
+    ]
+  }
+];
+
+/* kind: 'certificate' | 'track' */
+const CERTS = [
+  { name: 'Google Data Analytics',                 issuer: 'Google on Coursera', year: 2023, month: 'Feb', kind: 'certificate', note: 'Professional Certificate, Credly verified' },
+  { name: 'Google Advanced Data Analytics',        issuer: 'Google on Coursera', year: 2023, month: 'May', kind: 'certificate', note: 'Professional Certificate, Credly verified' },
+  { name: 'Google Digital Marketing and E-commerce', issuer: 'Google on Coursera', year: 2023, month: 'Sep', kind: 'certificate', note: 'Professional Certificate, Credly verified' },
+  { name: 'Data Analyst in Power BI',              issuer: 'DataCamp',           year: 2025, month: 'May', kind: 'track', note: 'Career track' },
+  { name: 'SQL for Business Analysts',             issuer: 'DataCamp',           year: 2025, month: 'Jun', kind: 'track', note: 'Skill track' }
+];
+
+const COURSEWORK = {
+  headline: '30+ individual courses completed',
+  span: '2023 to 2025, DataCamp',
+  groups: [
+    { area: 'Power BI',   examples: ['DAX Functions', 'Intermediate DAX', 'Data Modeling', 'Report Design', 'Exploratory Data Analysis', 'Trend Analysis', 'Case Study: HR Analytics', 'Case Study: Customer Churn'] },
+    { area: 'SQL',        examples: ['PostgreSQL Summary Stats and Window Functions', 'Functions for Manipulating Data'] },
+    { area: 'Python',     examples: ['Cleaning Data in Python', 'Writing Efficient Python Code', 'Sampling in Python'] },
+    { area: 'Excel',      examples: ['Data Analysis in Excel', 'Introduction to Power Query', 'Case Study: Customer Churn'] },
+    { area: 'Tooling',    examples: ['Introduction to Git', 'Understanding ChatGPT'] }
+  ]
+};
+
+/* ==========================================================================
+   RENDER. Nothing below here needs editing to add content.
+   ========================================================================== */
+</script>
+
+<style>
+:root {
+  color-scheme: light;
+
+  --navy:        #0f2440;
+  --navy-soft:   #1b3a63;
+  --plane:       #f5f6f6;
+  --surface:     #ffffff;
+  --surface-2:   #fbfbfa;
+
+  --ink:         #10151c;
+  --ink-2:       #4d5560;
+  --ink-muted:   #7d8894;
+
+  --rule:        #e3e5e6;
+  --rule-strong: #cdd2d6;
+
+  --series-1:    #0fb0a4;  /* teal, validated light */
+  --series-2:    #2a78d6;
+  --series-3:    #eb6834;
+  --neutral-mark:#c4cad0;
+
+  --good:        #0ca30c;
+
+  --shadow-s: 0 1px 2px rgba(16,21,28,.05), 0 2px 8px rgba(16,21,28,.05);
+  --shadow-m: 0 2px 4px rgba(16,21,28,.05), 0 8px 24px rgba(16,21,28,.07);
+
+  --radius:   14px;
+  --radius-s: 9px;
+  --maxw:     1080px;
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --navy:        #0a1626;
+    --navy-soft:   #16283f;
+    --plane:       #0b1220;
+    --surface:     #131c2b;
+    --surface-2:   #172234;
+
+    --ink:         #f2f5f8;
+    --ink-2:       #b7c1cc;
+    --ink-muted:   #8794a2;
+
+    --rule:        #24334a;
+    --rule-strong: #33455f;
+
+    --series-1:    #12aa9e;  /* teal, validated dark */
+    --series-2:    #3987e5;
+    --series-3:    #d95926;
+    --neutral-mark:#3b4c63;
+
+    --shadow-s: 0 1px 2px rgba(0,0,0,.30);
+    --shadow-m: 0 2px 4px rgba(0,0,0,.28), 0 10px 28px rgba(0,0,0,.32);
+  }
+}
+
+/* Same dark tokens again, under an explicit theme stamp. The media query above
+   follows the operating system; this block lets a host page or a viewer's own
+   theme toggle win, which it cannot do from inside a media query. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --navy:        #0a1626;
+  --navy-soft:   #16283f;
+  --plane:       #0b1220;
+  --surface:     #131c2b;
+  --surface-2:   #172234;
+
+  --ink:         #f2f5f8;
+  --ink-2:       #b7c1cc;
+  --ink-muted:   #8794a2;
+
+  --rule:        #24334a;
+  --rule-strong: #33455f;
+
+  --series-1:    #12aa9e;
+  --series-2:    #3987e5;
+  --series-3:    #d95926;
+  --neutral-mark:#3b4c63;
+
+  --shadow-s: 0 1px 2px rgba(0,0,0,.30);
+  --shadow-m: 0 2px 4px rgba(0,0,0,.28), 0 10px 28px rgba(0,0,0,.32);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--plane);
+  color: var(--ink);
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4 { line-height: 1.24; margin: 0; font-weight: 650; letter-spacing: -0.012em; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+a { color: inherit; }
+
+.wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+
+/* ---------- nav ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--plane) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+.nav-in { display: flex; align-items: center; gap: 6px; height: 52px; overflow-x: auto; scrollbar-width: none; }
+.nav-in::-webkit-scrollbar { display: none; }
+.nav-brand { font-weight: 660; font-size: .875rem; margin-right: auto; white-space: nowrap; }
+.nav a {
+  text-decoration: none; color: var(--ink-2); font-size: .8125rem; font-weight: 520;
+  padding: 6px 11px; border-radius: 999px; white-space: nowrap; transition: background .15s, color .15s;
+}
+.nav a:hover { background: var(--surface); color: var(--ink); }
+
+/* ---------- hero ---------- */
+.hero { background: var(--navy); color: #fff; position: relative; overflow: hidden; }
+.hero::after {
+  content: ""; position: absolute; inset: auto -120px -180px auto;
+  width: 460px; height: 460px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--series-1) 34%, transparent) 0%, transparent 66%);
+  pointer-events: none;
+}
+.hero-in { padding: 64px 0 60px; position: relative; z-index: 1; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 9px;
+  font-size: .6875rem; font-weight: 660; letter-spacing: .13em; text-transform: uppercase;
+  color: var(--series-1); margin-bottom: 20px;
+}
+.eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--series-1); border-radius: 2px; }
+.hero h1 { font-size: clamp(2.05rem, 5.6vw, 3.15rem); color: #fff; margin-bottom: 14px; }
+.hero-role { font-size: clamp(1rem, 2.3vw, 1.14rem); color: rgba(255,255,255,.80); font-weight: 500; margin-bottom: 26px; }
+.hero-role b { color: #fff; font-weight: 620; }
+.hero-sum { max-width: 68ch; color: rgba(255,255,255,.80); font-size: .96rem; }
+.hero-sum p + p { margin-top: .85em; }
+
+.contact { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 30px; }
+.contact a, .contact span {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 14px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.20); background: rgba(255,255,255,.06);
+  color: #fff; text-decoration: none; font-size: .8125rem; font-weight: 520;
+  transition: background .15s, border-color .15s;
+}
+.contact a:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.36); }
+.contact .ico { width: 14px; height: 14px; flex: none; opacity: .75; }
+
+/* ---------- section shell ---------- */
+section { padding: 62px 0; }
+section + section { border-top: 1px solid var(--rule); }
+.sec-head { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 30px; }
+.sec-num {
+  flex: none; width: 30px; height: 30px; border-radius: 50%;
+  border: 1.5px solid var(--series-1); color: var(--series-1);
+  display: grid; place-items: center; font-size: .75rem; font-weight: 700;
+  margin-top: 2px;
+}
+.sec-head h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); }
+.sec-head p { color: var(--ink-2); font-size: .875rem; margin: 5px 0 0; max-width: 62ch; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--rule);
+  border-radius: var(--radius); box-shadow: var(--shadow-s);
+}
+
+/* ---------- metrics ---------- */
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 14px; }
+.metric { padding: 20px 18px; }
+.metric .val { font-size: clamp(1.75rem, 4.4vw, 2.3rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; line-height: 1.05; }
+.metric .val .u { color: var(--series-1); }
+.metric .lab { font-size: .8125rem; font-weight: 600; margin-top: 8px; color: var(--ink); }
+.metric .note { font-size: .75rem; color: var(--ink-muted); margin-top: 2px; }
+
+/* ---------- career ---------- */
+.phasebar { margin-bottom: 34px; }
+.phasebar svg { display: block; width: 100%; height: auto; overflow: visible; }
+.phase-legend { display: grid; gap: 9px; margin-top: 16px; }
+.phase-legend > div { display: grid; grid-template-columns: 11px 1fr auto; gap: 10px; align-items: baseline; }
+.phase-legend i { width: 11px; height: 11px; border-radius: 3px; transform: translateY(1px); }
+.phase-legend .nm { font-size: .8125rem; font-weight: 600; color: var(--ink); }
+.phase-legend .yr { font-size: .75rem; color: var(--ink-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tl { position: relative; padding-left: 30px; }
+.tl::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--rule-strong); border-radius: 2px; }
+.tl-item { position: relative; padding-bottom: 26px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-item::before {
+  content: ""; position: absolute; left: -30px; top: 7px;
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--surface); border: 2.5px solid var(--rule-strong);
+}
+.tl-item.is-current::before { border-color: var(--series-1); box-shadow: 0 0 0 4px color-mix(in srgb, var(--series-1) 16%, transparent); }
+.tl-role { font-size: 1.03rem; font-weight: 640; }
+.tl-meta { font-size: .8125rem; color: var(--ink-2); margin-top: 1px; }
+.tl-meta .org { color: var(--series-1); font-weight: 620; }
+.tl-item ul { margin: 10px 0 0; padding-left: 18px; }
+.tl-item li { font-size: .875rem; color: var(--ink-2); margin-bottom: 5px; }
+.edu { margin-top: 30px; padding: 18px 20px; }
+.edu .k { font-size: .6875rem; font-weight: 660; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted); }
+.edu .d { font-weight: 620; margin-top: 6px; }
+.edu .s { font-size: .8125rem; color: var(--ink-2); }
+
+/* ---------- work ---------- */
+.work { display: grid; gap: 20px; }
+.work-card { padding: 26px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 30px; align-items: start; }
+.work-title { font-size: 1.12rem; font-weight: 650; }
+.work-meta { font-size: .8125rem; color: var(--ink-2); margin-top: 3px; }
+.work-meta .org { color: var(--series-1); font-weight: 620; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 18px; }
+.chip {
+  font-size: .6875rem; font-weight: 600; padding: 3px 9px; border-radius: 999px;
+  background: var(--surface-2); border: 1px solid var(--rule); color: var(--ink-2);
+}
+.pae { display: grid; gap: 13px; }
+.pae > div { display: grid; grid-template-columns: 74px 1fr; gap: 12px; align-items: start; }
+.pae .k { font-size: .6875rem; font-weight: 680; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-muted); padding-top: 3px; }
+.pae .v { font-size: .875rem; color: var(--ink-2); }
+.pae .is-result .v { color: var(--ink); font-weight: 560; }
+
+.viz { background: var(--surface-2); border: 1px solid var(--rule); border-radius: var(--radius-s); padding: 18px; }
+.viz-cap { font-size: .8125rem; font-weight: 640; }
+.viz-unit { font-size: .6875rem; color: var(--ink-muted); margin-top: 2px; margin-bottom: 14px; }
+.viz svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+/* ---------- builds ---------- */
+.builds { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+.build { padding: 22px; display: flex; flex-direction: column; transition: box-shadow .18s, transform .18s; }
+.build:hover { box-shadow: var(--shadow-m); transform: translateY(-2px); }
+.build-top { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.build-tag { font-size: .6875rem; font-weight: 660; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-muted); }
+.status { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; font-size: .6875rem; font-weight: 640; color: var(--ink-2); }
+.status .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--neutral-mark); flex: none; }
+.status.s-live .dot, .status.s-complete .dot { background: var(--good); }
+.status.s-inuse .dot { background: var(--series-1); }
+.status.s-baseline .dot { background: var(--series-2); }
+.status.s-planning .dot, .status.s-ongoing .dot { background: var(--series-3); }
+.build h3 { font-size: 1.02rem; margin-bottom: 8px; }
+.build .blurb { font-size: .875rem; color: var(--ink-2); }
+.build details { margin-top: 12px; }
+.build summary {
+  cursor: pointer; font-size: .75rem; font-weight: 640; color: var(--series-1);
+  list-style: none; display: inline-flex; align-items: center; gap: 5px;
+}
+.build summary::-webkit-details-marker { display: none; }
+.build summary::after { content: "+"; font-size: .95rem; line-height: 1; }
+.build details[open] summary::after { content: "\2212"; }
+.build details p { font-size: .8125rem; color: var(--ink-2); margin-top: 9px; }
+.build .foot { margin-top: auto; padding-top: 15px; }
+.build .chips { margin: 0 0 12px; }
+.build .links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.build .go {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: .8125rem; font-weight: 620; color: var(--series-1); text-decoration: none;
+}
+.build .go:hover { text-decoration: underline; }
+
+/* ---------- github portfolio ---------- */
+.repo-group { margin-bottom: 34px; }
+.repo-group:last-child { margin-bottom: 0; }
+.repo-group-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+.repo-group-head h3 { font-size: .9375rem; font-weight: 680; }
+.repo-group-head .n { font-size: .8125rem; color: var(--ink-muted); }
+.repo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.repo .tech {
+  font-size: .6875rem; font-weight: 660; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--series-1); margin-bottom: 9px;
+}
+.repo-more {
+  margin-top: 28px; padding: 16px 20px; font-size: .8125rem; color: var(--ink-2);
+  background: var(--surface-2); border: 1px solid var(--rule); border-radius: var(--radius-s);
+}
+.repo-more a { color: var(--series-1); font-weight: 620; text-decoration: none; }
+.repo-more a:hover { text-decoration: underline; }
+
+/* ---------- skills ---------- */
+.skill-note {
+  font-size: .75rem; color: var(--ink-muted); margin-bottom: 20px;
+  padding: 9px 13px; background: var(--surface-2); border: 1px solid var(--rule);
+  border-radius: var(--radius-s); display: inline-block;
+}
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.skill-card { padding: 22px; }
+.skill-card h3 { font-size: .8125rem; font-weight: 680; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 16px; }
+.bar-row { margin-bottom: 13px; }
+.bar-row:last-child { margin-bottom: 0; }
+.bar-lab { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: .8125rem; margin-bottom: 5px; }
+.bar-lab .n { color: var(--ink); font-weight: 520; }
+.bar-lab .v { color: var(--ink-muted); font-size: .6875rem; font-variant-numeric: tabular-nums; }
+.bar-track { height: 8px; background: var(--surface-2); border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--series-1); border-radius: 0 4px 4px 0; width: 0; transition: width .9s cubic-bezier(.22,.9,.28,1); }
+
+/* ---------- credentials ---------- */
+.rail { display: grid; grid-template-columns: repeat(var(--rail-n, 5), 1fr); gap: 0; position: relative; margin-bottom: 30px; }
+.rail::before { content: ""; position: absolute; left: 10%; right: 10%; top: 33px; height: 2px; background: var(--rule-strong); border-radius: 2px; }
+.rail-item { position: relative; text-align: center; padding: 0 8px; }
+.rail-yr { font-size: .6875rem; font-weight: 680; color: var(--ink-muted); font-variant-numeric: tabular-nums; margin-bottom: 8px; }
+.rail-dot {
+  width: 15px; height: 15px; border-radius: 50%; margin: 0 auto 12px;
+  background: var(--series-1); border: 3px solid var(--plane); position: relative; z-index: 1;
+  box-shadow: 0 0 0 1.5px var(--series-1);
+}
+.rail-item.k-track .rail-dot { background: var(--series-2); box-shadow: 0 0 0 1.5px var(--series-2); }
+.rail-nm { font-size: .75rem; font-weight: 600; color: var(--ink); line-height: 1.35; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 26px; font-size: .75rem; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); gap: 14px; }
+.cert { padding: 18px 20px; border-left: 3px solid var(--series-1); }
+.cert.k-track { border-left-color: var(--series-2); }
+.cert .nm { font-weight: 630; font-size: .9375rem; }
+.cert .is { font-size: .8125rem; color: var(--ink-2); margin-top: 3px; }
+.cert .nt { font-size: .6875rem; color: var(--ink-muted); margin-top: 7px; }
+
+.course { margin-top: 22px; padding: 24px; }
+.course-h { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.course-h .big { font-size: 1.2rem; font-weight: 680; }
+.course-h .sp { font-size: .8125rem; color: var(--ink-muted); }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.course-grid .a { font-size: .6875rem; font-weight: 680; letter-spacing: .07em; text-transform: uppercase; color: var(--series-1); margin-bottom: 7px; }
+.course-grid ul { margin: 0; padding-left: 16px; }
+.course-grid li { font-size: .8125rem; color: var(--ink-2); margin-bottom: 3px; }
+
+/* ---------- footer ---------- */
+footer { background: var(--navy); color: rgba(255,255,255,.66); padding: 34px 0; font-size: .8125rem; }
+footer .fin { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+footer b { color: #fff; font-weight: 620; }
+footer a { color: var(--series-1); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 860px) {
+  .work-card { grid-template-columns: 1fr; gap: 22px; }
+  .rail { grid-template-columns: 1fr; gap: 14px; }
+  .rail::before { left: 7px; right: auto; top: 8px; bottom: 8px; width: 2px; height: auto; }
+  .rail-item { text-align: left; padding: 0 0 0 30px; display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; }
+  .rail-dot { position: absolute; left: 0; top: 4px; margin: 0; }
+  .rail-yr { margin: 0; grid-column: 1; }
+  .rail-nm { grid-column: 2; }
+}
+@media (max-width: 560px) {
+  .wrap { padding: 0 18px; }
+  section { padding: 46px 0; }
+  .hero-in { padding: 46px 0 44px; }
+  .pae > div { grid-template-columns: 1fr; gap: 3px; }
+  .work-card, .build, .skill-card, .course { padding: 20px; }
+}
+
+/* ---------- print ---------- */
+@media print {
+  :root { --plane:#fff; --surface:#fff; --surface-2:#fff; --ink:#000; --ink-2:#333; --ink-muted:#555; --rule:#ccc; --rule-strong:#999; }
+  body { background: #fff; }
+  .nav { display: none; }
+  .hero { background: #fff; color: #000; }
+  .hero h1, .hero-role b { color: #000; }
+  .hero-role, .hero-sum { color: #333; }
+  .contact a, .contact span { color: #000; border-color: #bbb; background: #fff; }
+  .hero::after { display: none; }
+  footer { background: #fff; color: #333; border-top: 1px solid #ccc; }
+  footer b { color: #000; }
+  section { page-break-inside: avoid; padding: 26px 0; }
+  .build, .work-card, .cert, .skill-card, .repo, .repo-group { page-break-inside: avoid; box-shadow: none; }
+  .build details { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+  html { scroll-behavior: auto; }
+}
+</style>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <span class="nav-brand" id="navBrand"></span>
+    <a href="#path">Career</a>
+    <a href="#work">Work</a>
+    <a href="#builds">Projects</a>
+    <a href="#github">Data science</a>
+    <a href="#skills">Skills</a>
+    <a href="#learning">Learning</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="eyebrow" id="heroEyebrow"></div>
+    <h1 id="heroName"></h1>
+    <div class="hero-role" id="heroRole"></div>
+    <div class="hero-sum" id="heroSum"></div>
+    <div class="contact" id="heroContact"></div>
+  </div>
+</header>
+
+<main>
+  <section id="impact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div>
+          <h2>The short version</h2>
+          <p>Five numbers that cover most of what a first conversation asks about.</p>
+        </div>
+      </div>
+      <div class="metrics" id="metrics"></div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div>
+          <h2>How I got here</h2>
+          <p>Eight years in engineering, a self taught pivot into data, then two commercial roles that put the analysis next to the decision.</p>
+        </div>
+      </div>
+      <div class="phasebar" id="phasebar"></div>
+      <div class="tl" id="timeline"></div>
+      <div class="card edu" id="education"></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div>
+          <h2>Work that shipped</h2>
+          <p>Two builds from the day job, each with the problem it solved and what changed after.</p>
+        </div>
+      </div>
+      <div class="work" id="workList"></div>
+    </div>
+  </section>
+
+  <section id="builds">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div>
+          <h2>Things I build on my own time</h2>
+          <p>Personal projects, all of them running. They are how I keep the technical half sharp when the day job leans commercial.</p>
+        </div>
+      </div>
+      <div class="builds" id="buildList"></div>
+    </div>
+  </section>
+
+  <section id="github">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">05</div>
+        <div>
+          <h2>Data science portfolio</h2>
+          <p>Published work on GitHub and Kaggle, from before and during the move into commercial roles, grouped by what the technique is for. Two of these run on datasets I collected and published myself rather than downloaded.</p>
+        </div>
+      </div>
+      <div id="githubGroups"></div>
+      <div class="repo-more" id="githubMore"></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">06</div>
+        <div>
+          <h2>What I work with</h2>
+          <p>Grouped by what the tool is for rather than by how it is billed on a job description.</p>
+        </div>
+      </div>
+      <div class="skill-note">Self assessed. Bars show my own read of depth, not a certification score.</div>
+      <div class="skill-grid" id="skillList"></div>
+    </div>
+  </section>
+
+  <section id="learning">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">07</div>
+        <div>
+          <h2>How I retrained</h2>
+          <p>Three Google professional certificates and two DataCamp tracks, backed by course work done alongside full time roles.</p>
+        </div>
+      </div>
+      <div class="rail" id="rail"></div>
+      <div class="legend">
+        <span><i style="background:var(--series-1)"></i>Professional certificate</span>
+        <span><i style="background:var(--series-2)"></i>DataCamp track</span>
+      </div>
+      <div class="cert-grid" id="certs"></div>
+      <div class="card course" id="course"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap fin">
+    <div id="footLeft"></div>
+    <div id="footRight"></div>
+  </div>
+</footer>
+
+<script>
+/* ---------- helpers ---------- */
+const $  = id => document.getElementById(id);
+const el = (tag, cls, html) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (html != null) n.innerHTML = html;
+  return n;
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svgNS = 'http://www.w3.org/2000/svg';
+const mk = (tag, attrs) => {
+  const n = document.createElementNS(svgNS, tag);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  return n;
+};
+const ICON = {
+  mail: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>',
+  phone:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>',
+  link: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 21V9m0 4c0-2 1.3-4 4-4s4 1.7 4 5v7"/></svg>',
+  git:  '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-4 1.2-4-2.2-6-2.7m12 4.7v-3.4c0-1 .1-1.4-.5-2 2.6-.3 5.3-1.3 5.3-5.8 0-1.3-.5-2.4-1.2-3.2.1-.3.5-1.5-.2-3.2 0 0-1-.3-3.4 1.2a11.6 11.6 0 0 0-6 0C6.6 3.1 5.6 3.4 5.6 3.4c-.7 1.7-.3 2.9-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.5 2.7 5.5 5.3 5.8-.4.4-.5.9-.5 1.5V21"/></svg>',
+  pin:  '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+  chart:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15v3M12 9v9M17 5v13"/></svg>',
+  arrow:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h13m-5-6 6 6-6 6"/></svg>'
+};
+
+/* ---------- hero ---------- */
+$('navBrand').textContent = PROFILE.name;
+$('heroEyebrow').textContent = PROFILE.positioning;
+$('heroName').textContent = PROFILE.name;
+$('heroRole').innerHTML = esc(PROFILE.headline) + '<br><b>' + esc(PROFILE.currentRole) + '</b> at <b>' + esc(PROFILE.currentOrg) + '</b>';
+$('heroSum').innerHTML = PROFILE.summary.map(p => '<p>' + esc(p) + '</p>').join('');
+$('heroContact').innerHTML = [
+  '<a href="mailto:' + PROFILE.email + '">' + ICON.mail + PROFILE.email + '</a>',
+  PROFILE.phone ? '<a href="tel:' + PROFILE.phone.replace(/-/g, '') + '">' + ICON.phone + PROFILE.phone + '</a>' : '',
+  '<a href="' + PROFILE.linkedinUrl + '" target="_blank" rel="noopener">' + ICON.link + 'LinkedIn</a>',
+  '<a href="' + PROFILE.githubUrl + '" target="_blank" rel="noopener">' + ICON.git + 'GitHub</a>',
+  '<a href="' + PROFILE.kaggleUrl + '" target="_blank" rel="noopener">' + ICON.chart + 'Kaggle</a>',
+  '<span>' + ICON.pin + esc(PROFILE.location) + '</span>'
+].join('');
+
+/* ---------- metrics, with count up ---------- */
+const metricsBox = $('metrics');
+METRICS.forEach(m => {
+  const c = el('div', 'card metric');
+  c.innerHTML =
+    '<div class="val"><span class="u">' + esc(m.prefix || '') + '</span>' +
+      '<span class="num" data-to="' + m.value + '">0</span>' +
+      '<span class="u">' + esc(m.suffix || '') + '</span></div>' +
+    '<div class="lab">' + esc(m.label) + '</div>' +
+    '<div class="note">' + esc(m.note) + '</div>';
+  metricsBox.appendChild(c);
+});
+
+/* ---------- phase bar ----------
+   Sized in real CSS pixels so label text keeps its true size at any viewport.
+   Labels are clamped inside the box; if they still cannot sit over their own
+   band without touching, the whole label row moves to a legend underneath. */
+(function phaseBar() {
+  const host  = $('phasebar');
+  const TONES = ['var(--neutral-mark)', 'var(--series-2)', 'var(--series-1)'];
+  const start = Math.min(...PHASES.map(p => p.from), PIVOT.year);
+  const end   = Math.max(...PHASES.map(p => p.to));
+  const span  = Math.max(1, end - start);
+  const yearsOf = p => p.from + (p.to >= end ? ' to now' : ' to ' + p.to);
+
+  /* Clamp each label inside [pad, W-pad] and report whether any two touch. */
+  function place(nodes, W, pad, gap) {
+    const items = nodes.map(o => {
+      const w = o.node.getBBox().width;
+      return { node: o.node, w: w, cx: Math.min(Math.max(o.cx, pad + w / 2), W - pad - w / 2) };
+    });
+    let clash = false;
+    for (let i = 1; i < items.length; i++) {
+      if (items[i].cx - items[i].w / 2 < items[i - 1].cx + items[i - 1].w / 2 + gap) clash = true;
+    }
+    items.forEach(it => it.node.setAttribute('x', it.cx));
+    return clash;
+  }
+
+  function render() {
+    host.innerHTML = '';
+    const W = Math.max(300, Math.round(host.clientWidth || 900));
+    const padX = 2;
+    const x = y => padX + ((y - start) / span) * (W - padX * 2);
+
+    const barH = 20, gap = 2;
+    const svg = mk('svg', { role: 'img',
+      'aria-label': 'Career phases from ' + start + ' to ' + end });
+    host.appendChild(svg);
+
+    /* Bands and pivot marker are drawn first; the label row decides the height. */
+    const draw = barTop => {
+      PHASES.forEach((p, i) => {
+        const x0 = x(p.from), x1 = x(p.to);
+        const g = mk('g', {});
+        g.appendChild(mk('rect', {
+          x: x0 + (i ? gap : 0), y: barTop,
+          width: Math.max(2, x1 - x0 - (i ? gap : 0)), height: barH,
+          rx: 4, fill: TONES[i % TONES.length]
+        }));
+        const t = mk('title', {});
+        t.textContent = p.label + ', ' + yearsOf(p) + '. ' + p.note;
+        g.appendChild(t);
+        svg.appendChild(g);
+      });
+      const px = x(PIVOT.year);
+      svg.appendChild(mk('line', { x1: px, y1: barTop - 5, x2: px, y2: barTop + barH + 5,
+        stroke: 'var(--series-3)', 'stroke-width': 2.5 }));
+      svg.appendChild(mk('circle', { cx: px, cy: barTop - 5, r: 4, fill: 'var(--series-3)' }));
+    };
+
+    /* Try the in-chart label row, shrinking before giving up on it. */
+    let labelled = false, barTop = 30;
+    for (const fs of [15, 14, 13, 12]) {
+      svg.innerHTML = '';
+      draw(barTop);
+      const names = [], years = [];
+      PHASES.forEach(p => {
+        const cx = (x(p.from) + x(p.to)) / 2;
+        const n = mk('text', { x: cx, y: barTop - 11, 'text-anchor': 'middle',
+          fill: 'var(--ink)', 'font-size': fs, 'font-weight': '640', 'font-family': 'var(--font)' });
+        n.textContent = p.label;
+        svg.appendChild(n); names.push({ node: n, cx: cx });
+
+        const v = mk('text', { x: cx, y: barTop + barH + 17, 'text-anchor': 'middle',
+          fill: 'var(--ink-muted)', 'font-size': fs - 3, 'font-family': 'var(--font)' });
+        v.textContent = yearsOf(p);
+        svg.appendChild(v); years.push({ node: v, cx: cx });
+      });
+      const clash = place(names, W, padX, 12) || place(years, W, padX, 12);
+      if (!clash) {
+        const pv = mk('text', { x: x(PIVOT.year), y: barTop + barH + 37, 'text-anchor': 'middle',
+          fill: 'var(--series-3)', 'font-size': fs - 3, 'font-weight': '620', 'font-family': 'var(--font)' });
+        pv.textContent = PIVOT.label + ', ' + PIVOT.year;
+        svg.appendChild(pv);
+        place([{ node: pv, cx: x(PIVOT.year) }], W, padX, 0);
+        svg.setAttribute('viewBox', '0 0 ' + W + ' ' + (barTop + barH + 44));
+        labelled = true;
+        break;
+      }
+    }
+
+    /* Too tight for in-chart labels: keep the bands, move the names below. */
+    if (!labelled) {
+      svg.innerHTML = '';
+      barTop = 2;
+      draw(barTop);
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + (barTop + barH + 7));
+
+      const leg = el('div', 'phase-legend');
+      PHASES.forEach((p, i) => {
+        leg.appendChild(el('div', null,
+          '<i style="background:' + TONES[i % TONES.length] + '"></i>' +
+          '<span class="nm">' + esc(p.label) + '</span>' +
+          '<span class="yr">' + esc(yearsOf(p)) + '</span>'));
+      });
+      leg.appendChild(el('div', null,
+        '<i style="background:var(--series-3)"></i>' +
+        '<span class="nm">' + esc(PIVOT.label) + '</span>' +
+        '<span class="yr">' + PIVOT.year + '</span>'));
+      host.appendChild(leg);
+    }
+  }
+
+  render();
+  let t;
+  window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(render, 150); });
+})();
+
+/* ---------- career timeline ---------- */
+const tlBox = $('timeline');
+ROLES.forEach(r => {
+  const item = el('div', 'tl-item' + (r.current ? ' is-current' : ''));
+  item.innerHTML =
+    '<div class="tl-role">' + esc(r.role) + '</div>' +
+    '<div class="tl-meta"><span class="org">' + esc(r.org) + '</span> &middot; ' + esc(r.period) + '</div>' +
+    '<ul>' + r.points.map(p => '<li>' + esc(p) + '</li>').join('') + '</ul>';
+  tlBox.appendChild(item);
+});
+$('education').innerHTML =
+  '<div class="k">Education</div>' +
+  '<div class="d">' + esc(EDUCATION.degree) + '</div>' +
+  '<div class="s">' + esc(EDUCATION.school) + ' &middot; ' + esc(EDUCATION.period) + ' &middot; ' + esc(EDUCATION.detail) + '</div>';
+
+/* ---------- work viz ---------- */
+function vizCompare(v) {
+  const W = 420, rowH = 46, padL = 66, padR = 58;
+  const H = v.items.length * rowH + 8;
+  const max = Math.max(...v.items.map(i => i.value));
+  const svg = mk('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img',
+    'aria-label': v.caption + ' in ' + v.unit });
+
+  v.items.forEach((it, i) => {
+    const y = i * rowH + 8;
+    const w = Math.max(3, (it.value / max) * (W - padL - padR));
+    const fill = it.tone === 'accent' ? 'var(--series-1)' : 'var(--neutral-mark)';
+
+    const lab = mk('text', { x: 0, y: y + 15, fill: 'var(--ink-2)',
+      'font-size': '13', 'font-weight': '560', 'font-family': 'var(--font)' });
+    lab.textContent = it.label;
+    svg.appendChild(lab);
+
+    const g = mk('g', {});
+    g.appendChild(mk('rect', { x: padL, y: y + 3, width: w, height: 18, rx: 4, fill: fill }));
+    const t = mk('title', {});
+    t.textContent = it.label + ': ' + it.value + ' ' + v.unit;
+    g.appendChild(t);
+    svg.appendChild(g);
+
+    const val = mk('text', { x: padL + w + 9, y: y + 17, fill: 'var(--ink)',
+      'font-size': '14', 'font-weight': '660', 'font-family': 'var(--font)' });
+    val.textContent = it.value.toLocaleString();
+    svg.appendChild(val);
+  });
+
+  const drop = Math.round((1 - v.items[v.items.length - 1].value / v.items[0].value) * 100);
+  const note = mk('text', { x: 0, y: H - 2, fill: 'var(--good)',
+    'font-size': '13', 'font-weight': '640', 'font-family': 'var(--font)' });
+  note.textContent = drop + '% less time per task';
+  svg.appendChild(note);
+  return svg;
+}
+
+function vizUplift(v) {
+  const W = 420, rowH = 56, padR = 54;
+  const H = v.items.length * rowH;
+  const max = Math.max(...v.items.map(i => i.value));
+  const svg = mk('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img',
+    'aria-label': v.caption + ', ' + v.unit });
+
+  v.items.forEach((it, i) => {
+    const y = i * rowH;
+    const full = W - padR;
+    const wBase = (v.baseline / max) * full;
+    const wVal  = (it.value / max) * full;
+
+    const lab = mk('text', { x: 0, y: y + 13, fill: 'var(--ink-2)',
+      'font-size': '13', 'font-weight': '560', 'font-family': 'var(--font)' });
+    lab.textContent = it.label;
+    svg.appendChild(lab);
+
+    svg.appendChild(mk('rect', { x: 0, y: y + 22, width: wBase, height: 16, rx: 4,
+      fill: 'var(--neutral-mark)' }));
+
+    const g = mk('g', {});
+    g.appendChild(mk('rect', { x: wBase + 2, y: y + 22, width: Math.max(3, wVal - wBase - 2),
+      height: 16, rx: 4, fill: 'var(--series-1)' }));
+    const t = mk('title', {});
+    t.textContent = it.label + ': ' + it.value + ' versus baseline ' + v.baseline;
+    g.appendChild(t);
+    svg.appendChild(g);
+
+    const val = mk('text', { x: wVal + 9, y: y + 35, fill: 'var(--good)',
+      'font-size': '14', 'font-weight': '660', 'font-family': 'var(--font)' });
+    val.textContent = '+' + (it.value - v.baseline) + '%';
+    svg.appendChild(val);
+  });
+  return svg;
+}
+
+const workBox = $('workList');
+WORK.forEach(w => {
+  const card = el('div', 'card work-card');
+  const left = el('div');
+  left.innerHTML =
+    '<div class="work-title">' + esc(w.title) + '</div>' +
+    '<div class="work-meta"><span class="org">' + esc(w.org) + '</span> &middot; ' + esc(w.period) + '</div>' +
+    '<div class="chips">' + w.stack.map(s => '<span class="chip">' + esc(s) + '</span>').join('') + '</div>' +
+    '<div class="pae">' +
+      '<div><div class="k">Problem</div><div class="v">' + esc(w.problem) + '</div></div>' +
+      '<div><div class="k">Approach</div><div class="v">' + esc(w.approach) + '</div></div>' +
+      '<div class="is-result"><div class="k">Result</div><div class="v">' + esc(w.result) + '</div></div>' +
+    '</div>';
+
+  const right = el('div', 'viz');
+  right.innerHTML = '<div class="viz-cap">' + esc(w.viz.caption) + '</div>' +
+                    '<div class="viz-unit">' + esc(w.viz.unit) + '</div>';
+  right.appendChild(w.viz.type === 'compare' ? vizCompare(w.viz) : vizUplift(w.viz));
+
+  card.appendChild(left); card.appendChild(right);
+  workBox.appendChild(card);
+});
+
+/* ---------- builds and github repos ---------- */
+const statusClass = s => 's-' + s.toLowerCase().replace(/\s+/g, '');
+
+/* One card renderer shared by the personal builds and the GitHub repos.
+   The eyebrow is a tag on a build and the technique caption on a repo. */
+function projectCard(p, extraClass, eyebrowClass) {
+  const c = el('div', 'card build ' + extraClass);
+  const links = p.links || [];
+  let html =
+    '<div class="build-top">' +
+      '<span class="' + eyebrowClass + '">' + esc(p.tag || p.technique || '') + '</span>' +
+      '<span class="status ' + statusClass(p.status) + '"><span class="dot"></span>' + esc(p.status) + '</span>' +
+    '</div>' +
+    '<h3>' + esc(p.name) + '</h3>' +
+    '<div class="blurb">' + esc(p.blurb) + '</div>';
+  if (p.detail) {
+    html += '<details><summary>How it works</summary><p>' + esc(p.detail) + '</p></details>';
+  }
+  html += '<div class="foot">' +
+      '<div class="chips">' + p.stack.map(s => '<span class="chip">' + esc(s) + '</span>').join('') + '</div>' +
+      (links.length
+        ? '<div class="links">' + links.map(l =>
+            '<a class="go" href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
+            esc(l.label) + ICON.arrow + '</a>').join('') + '</div>'
+        : '') +
+    '</div>';
+  c.innerHTML = html;
+  return c;
+}
+
+const buildsBox = $('buildList');
+BUILDS.forEach(b => buildsBox.appendChild(projectCard(b, '', 'build-tag')));
+
+const ghBox = $('githubGroups');
+GITHUB.groups.forEach(g => {
+  const sec = el('div', 'repo-group');
+  sec.innerHTML =
+    '<div class="repo-group-head"><h3>' + esc(g.group) + '</h3>' +
+    '<span class="n">' + esc(g.note) + '</span></div>';
+  const grid = el('div', 'repo-grid');
+  g.items.forEach(p => grid.appendChild(projectCard(p, 'repo', 'tech')));
+  sec.appendChild(grid);
+  ghBox.appendChild(sec);
+});
+$('githubMore').innerHTML =
+  'These are the ones worth reading. The rest of the work, including the foundational ' +
+  'classifiers, the Shopee price tracker and the Stock Exchange of Thailand scraper, sits on ' +
+  '<a href="' + GITHUB.profile + '" target="_blank" rel="noopener">GitHub</a> and ' +
+  '<a href="' + GITHUB.kaggle + '" target="_blank" rel="noopener">Kaggle</a>.';
+
+/* ---------- skills ---------- */
+const skillsBox = $('skillList');
+SKILLS.forEach(g => {
+  const c = el('div', 'card skill-card');
+  let html = '<h3>' + esc(g.group) + '</h3>';
+  g.items.forEach(i => {
+    html +=
+      '<div class="bar-row">' +
+        '<div class="bar-lab"><span class="n">' + esc(i.name) + '</span><span class="v">' + i.level + '</span></div>' +
+        '<div class="bar-track"><div class="bar-fill" data-w="' + i.level + '"></div></div>' +
+      '</div>';
+  });
+  c.innerHTML = html;
+  skillsBox.appendChild(c);
+});
+
+/* ---------- credentials ---------- */
+const railBox = $('rail');
+/* Custom property, not an inline grid-template, so the narrow-screen media
+   query can still collapse the rail to a single column. */
+railBox.style.setProperty('--rail-n', CERTS.length);
+CERTS.forEach(c => {
+  const i = el('div', 'rail-item k-' + c.kind);
+  i.innerHTML =
+    '<div class="rail-yr">' + esc(c.month) + ' ' + c.year + '</div>' +
+    '<div class="rail-dot"></div>' +
+    '<div class="rail-nm">' + esc(c.name) + '</div>';
+  railBox.appendChild(i);
+});
+
+const certBox = $('certs');
+CERTS.forEach(c => {
+  const n = el('div', 'card cert k-' + c.kind);
+  n.innerHTML =
+    '<div class="nm">' + esc(c.name) + '</div>' +
+    '<div class="is">' + esc(c.issuer) + ' &middot; ' + esc(c.month) + ' ' + c.year + '</div>' +
+    '<div class="nt">' + esc(c.note) + '</div>';
+  certBox.appendChild(n);
+});
+
+$('course').innerHTML =
+  '<div class="course-h"><span class="big">' + esc(COURSEWORK.headline) + '</span>' +
+  '<span class="sp">' + esc(COURSEWORK.span) + '</span></div>' +
+  '<div class="course-grid">' + COURSEWORK.groups.map(g =>
+    '<div><div class="a">' + esc(g.area) + '</div><ul>' +
+    g.examples.map(e => '<li>' + esc(e) + '</li>').join('') + '</ul></div>'
+  ).join('') + '</div>';
+
+/* ---------- footer ---------- */
+$('footLeft').innerHTML = '<b>' + esc(PROFILE.name) + '</b> &middot; ' + esc(PROFILE.location) +
+  ' &middot; <a href="mailto:' + PROFILE.email + '">' + PROFILE.email + '</a>';
+$('footRight').innerHTML = 'Updated ' + esc(PAGE.updated) + ' &middot; ' + esc(PAGE.version) +
+  ' &middot; generated from the data block at the top of this file';
+
+/* ---------- animation on scroll ---------- */
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function runBars(root) {
+  root.querySelectorAll('.bar-fill').forEach(b => { b.style.width = b.dataset.w + '%'; });
+}
+function countUp(node) {
+  const to = +node.dataset.to;
+  if (reduce) { node.textContent = to.toLocaleString(); return; }
+  const dur = 900, t0 = performance.now();
+  const step = now => {
+    const p = Math.min(1, (now - t0) / dur);
+    const e = 1 - Math.pow(1 - p, 3);
+    node.textContent = Math.round(to * e).toLocaleString();
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      en.target.querySelectorAll('.num').forEach(countUp);
+      runBars(en.target);
+      obs.unobserve(en.target);
+    });
+  }, { threshold: 0.2 });
+  io.observe($('metrics'));
+  io.observe($('skills'));
+} else {
+  document.querySelectorAll('.num').forEach(countUp);
+  runBars(document);
+}
+</script>
+</body>
+</html>
