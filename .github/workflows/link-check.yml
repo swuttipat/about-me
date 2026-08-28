@@ -1,0 +1,66 @@
+name: Link check
+
+on:
+  schedule:
+    # 06:00 UTC on the 1st of each month (13:00 Bangkok).
+    - cron: '0 6 1 * *'
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'scripts/link-check.sh'
+      - '.github/workflows/link-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links in index.html
+        id: check
+        run: bash scripts/link-check.sh index.html
+
+      - name: Publish summary
+        if: always()
+        run: cat link-check-summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      # Only file an issue for scheduled / manual runs. On a pull request the
+      # failing check is the signal, and an issue would just be noise.
+      - name: Open or update the tracking issue
+        if: failure() && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          printf '\n---\n[Workflow run](%s)\n' "$RUN_URL" >> link-check-summary.md
+
+          existing="$(gh issue list \
+            --repo "$REPO" \
+            --state open \
+            --label link-check \
+            --limit 1 \
+            --json number \
+            --jq '.[0].number // empty')"
+
+          if [[ -n "$existing" ]]; then
+            gh issue comment "$existing" --repo "$REPO" --body-file link-check-summary.md
+            echo "Commented on existing issue #$existing"
+          else
+            gh label create link-check \
+              --repo "$REPO" \
+              --color d93f0b \
+              --description 'Automated link check found something' \
+              2>/dev/null || true
+            gh issue create \
+              --repo "$REPO" \
+              --title "Link check: broken link(s) in index.html" \
+              --label link-check \
+              --body-file link-check-summary.md
+          fi
